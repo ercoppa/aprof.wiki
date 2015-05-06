@@ -1,7 +1,7 @@
 ## Download
 
-  *  (22 Dec 2014) *aprof 0.2.1*: [TGZ](https://drive.google.com/file/d/0BzPEdOad795Xd3J3WW1MOW8zaWs/view?usp=sharing)
-  * (10 Dec 2013) *aprof-plot 0.2.0*: [TGZ](https://aprof.googlecode.com/files/aprof-plot-0.2.0.tar.gz)
+  *  (22 Dec 2014) *aprof 0.2.1*: [\[TGZ\]](https://drive.google.com/file/d/0BzPEdOad795Xd3J3WW1MOW8zaWs/view?usp=sharing)
+  * (10 Dec 2013) *aprof-plot 0.2.0*: [\[TGZ\]](https://aprof.googlecode.com/files/aprof-plot-0.2.0.tar.gz)
 
 ## Overview
 
@@ -22,7 +22,7 @@ aprof is a [Valgrind](http://valgrind.org/) tool for performance profiling desig
 
   * Emilio Coppa, Camil Demetrescu, Irene Finocchi: Input-Sensitive Profiling. _IEEE Transactions on Software Engineering_ (TSE), 40(12), pp 1185-1205, 2014.  [[https://drive.google.com/file/d/0BzPEdOad795XSzdTRmZTQ3NaaXc/view?usp=sharing Paper]] [[http://dx.doi.org/10.1109/TSE.2014.2339825 DOI: 10.1109/TSE.2014.2339825]] 
 
-  * Emilio Coppa, Camil Demetrescu, Irene Finocchi, Romolo Marotta: Estimating the Empirical Cost Function of Routines with Dynamic Workloads. In _ Proceedings of the 12th IEEE/ACM International Symposium on Code Generation and Optimization_ (CGO 2014), February 15-19, 2014, Orlando, Florida. [[https://drive.google.com/file/d/0BzPEdOad795XSWY5anVOdlQwbTQ/edit?usp=sharing Paper]]  [[https://drive.google.com/file/d/0BzPEdOad795Xd1RKUE1STTdNbHc/edit?usp=sharing Slides]] [[http://dl.acm.org/citation.cfm?doid=2254064.2254076 DOI: 2254064.2254076]]
+  * Emilio Coppa, Camil Demetrescu, Irene Finocchi, Romolo Marotta: Estimating the Empirical Cost Function of Routines with Dynamic Workloads. In _ Proceedings of the 12th IEEE/ACM International Symposium on Code Generation and Optimization_ (CGO 2014), February 15-19, 2014, Orlando, Florida. [\[Paper\]](https://drive.google.com/file/d/0BzPEdOad795XSWY5anVOdlQwbTQ/edit?usp=sharing)  [\[Slides\]](https://drive.google.com/file/d/0BzPEdOad795Xd1RKUE1STTdNbHc/edit?usp=sharing) [\[DOI: 2254064.2254076\]](http://dl.acm.org/citation.cfm?doid=2254064.2254076)
 
   * Emilio Coppa, Camil Demetrescu, Irene Finocchi: Input-Sensitive Profiling. In _Proceedings of the 33rd ACM SIGPLAN Conference on Programming Language Design and Implementation_ (PLDI 2012), June 11-16, 2012, Beijing, China. [[http://aprof.googlecode.com/files/pldi055-coppa.pdf Paper]]  [[http://aprof.googlecode.com/files/aprof-PLDI.pdf Slides]] [[https://aprof.googlecode.com/files/poster.pdf Poster]] [[http://dl.acm.org/citation.cfm?doid=2581122.2544143 DOI: 10.1145/2544137.2544143]]
   
