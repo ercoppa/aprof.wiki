@@ -17,8 +17,8 @@ aprof is a [Valgrind](http://valgrind.org/) tool for performance profiling desig
 [Camil Demetrescu](http://www.dis.uniroma1.it/~demetres)  | Romolo Marotta
 [Irene Finocchi](http://www.dsi.uniroma1.it/~finocchi) | Luca Di Maio
 
-== Research papers ==
-  * Emilio Coppa: An interactive visualization framework for performance analysis. To appear in _8th International Conference on Performance Evaluation Methodologies and Tools_ (VALUETOOLS 2014). [[https://drive.google.com/file/d/0BzPEdOad795XM3M4aGh0SXFfRzg/view?usp=sharing Paper]] [[https://drive.google.com/file/d/0BzPEdOad795XRkZNd3FNYU02VzA/view?usp=sharing Slides]]
+## Research papers
+  * Emilio Coppa: An interactive visualization framework for performance analysis. To appear in _8th International Conference on Performance Evaluation Methodologies and Tools_ (VALUETOOLS 2014). [Paper](https://drive.google.com/file/d/0BzPEdOad795XM3M4aGh0SXFfRzg/view?usp=sharing) [Slides](https://drive.google.com/file/d/0BzPEdOad795XRkZNd3FNYU02VzA/view?usp=sharing)
 
   * Emilio Coppa, Camil Demetrescu, Irene Finocchi: Input-Sensitive Profiling. _IEEE Transactions on Software Engineering_ (TSE), 40(12), pp 1185-1205, 2014.  [[https://drive.google.com/file/d/0BzPEdOad795XSzdTRmZTQ3NaaXc/view?usp=sharing Paper]] [[http://dx.doi.org/10.1109/TSE.2014.2339825 DOI: 10.1109/TSE.2014.2339825]] 
 
