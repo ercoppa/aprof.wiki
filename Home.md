@@ -11,10 +11,11 @@ aprof is a [Valgrind](http://valgrind.org/) tool for performance profiling desig
 
 ## Developers
 
-|| *Current* || *Former* ||
-|| [https://sites.google.com/a/di.uniroma1.it/coppa/ Emilio Coppa] (chief developer) || Bruno Aleandri ||
-|| [http://www.dis.uniroma1.it/~demetres Camil Demetrescu] || Romolo Marotta ||
-|| [http://www.dsi.uniroma1.it/~finocchi Irene Finocchi] || Luca Di Maio ||
+**Current**  | **Former**
+------------- | -------------
+[Emilio Coppa](https://sites.google.com/a/di.uniroma1.it/coppa/) (chief developer) | Bruno Aleandri
+[Camil Demetrescu](http://www.dis.uniroma1.it/~demetres)  | Romolo Marotta
+[Irene Finocchi](http://www.dsi.uniroma1.it/~finocchi) | Luca Di Maio
 
 == Research papers ==
   * Emilio Coppa: An interactive visualization framework for performance analysis. To appear in _8th International Conference on Performance Evaluation Methodologies and Tools_ (VALUETOOLS 2014). [[https://drive.google.com/file/d/0BzPEdOad795XM3M4aGh0SXFfRzg/view?usp=sharing Paper]] [[https://drive.google.com/file/d/0BzPEdOad795XRkZNd3FNYU02VzA/view?usp=sharing Slides]]
