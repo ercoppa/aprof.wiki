@@ -1,1 +1,1 @@
-* [Download](wiki#download)
+* [Download](Home#download)
