@@ -5,7 +5,7 @@
 
 ## Overview
 
-aprof is a [http://valgrind.org/ Valgrind] tool for performance profiling designed to help developers discover hidden asymptotic inefficiencies in the code. From one or more runs of a program, aprof measures how the performance of individual routines scales as a function of the input size, yielding clues to its growth rate and to the [http://xlinux.nist.gov/dads/HTML/bigOnotation.html "big-O"] of the program.
+aprof is a [Valgrind](http://valgrind.org/) tool for performance profiling designed to help developers discover hidden asymptotic inefficiencies in the code. From one or more runs of a program, aprof measures how the performance of individual routines scales as a function of the input size, yielding clues to its growth rate and to the ["big-O"](http://xlinux.nist.gov/dads/HTML/bigOnotation.html) of the program.
 
 <img src="http://aprof.googlecode.com/svn/trunk/aprofplot/graphs/aprof-plot-0.1c.png"/>
 
