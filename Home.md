@@ -18,9 +18,9 @@ aprof is a [Valgrind](http://valgrind.org/) tool for performance profiling desig
 [Irene Finocchi](http://www.dsi.uniroma1.it/~finocchi) | Luca Di Maio
 
 ## Research papers
-  * Emilio Coppa: An interactive visualization framework for performance analysis. To appear in _8th International Conference on Performance Evaluation Methodologies and Tools_ (VALUETOOLS 2014). [Paper](https://drive.google.com/file/d/0BzPEdOad795XM3M4aGh0SXFfRzg/view?usp=sharing) [\[Slides\]](https://drive.google.com/file/d/0BzPEdOad795XRkZNd3FNYU02VzA/view?usp=sharing)
+  * Emilio Coppa: An interactive visualization framework for performance analysis. To appear in _8th International Conference on Performance Evaluation Methodologies and Tools_ (VALUETOOLS 2014). [\[Paper\]](https://drive.google.com/file/d/0BzPEdOad795XM3M4aGh0SXFfRzg/view?usp=sharing) [\[Slides\]](https://drive.google.com/file/d/0BzPEdOad795XRkZNd3FNYU02VzA/view?usp=sharing)
 
-  * Emilio Coppa, Camil Demetrescu, Irene Finocchi: Input-Sensitive Profiling. _IEEE Transactions on Software Engineering_ (TSE), 40(12), pp 1185-1205, 2014.  [[https://drive.google.com/file/d/0BzPEdOad795XSzdTRmZTQ3NaaXc/view?usp=sharing Paper]] [[http://dx.doi.org/10.1109/TSE.2014.2339825 DOI: 10.1109/TSE.2014.2339825]] 
+  * Emilio Coppa, Camil Demetrescu, Irene Finocchi: Input-Sensitive Profiling. _IEEE Transactions on Software Engineering_ (TSE), 40(12), pp 1185-1205, 2014.  [\[Paper\]](https://drive.google.com/file/d/0BzPEdOad795XSzdTRmZTQ3NaaXc/view?usp=sharing) [\[DOI: 10.1109/TSE.2014.2339825\]](http://dx.doi.org/10.1109/TSE.2014.2339825)
 
   * Emilio Coppa, Camil Demetrescu, Irene Finocchi, Romolo Marotta: Estimating the Empirical Cost Function of Routines with Dynamic Workloads. In _ Proceedings of the 12th IEEE/ACM International Symposium on Code Generation and Optimization_ (CGO 2014), February 15-19, 2014, Orlando, Florida. [\[Paper\]](https://drive.google.com/file/d/0BzPEdOad795XSWY5anVOdlQwbTQ/edit?usp=sharing)  [\[Slides\]](https://drive.google.com/file/d/0BzPEdOad795Xd1RKUE1STTdNbHc/edit?usp=sharing) [\[DOI: 2254064.2254076\]](http://dl.acm.org/citation.cfm?doid=2254064.2254076)
 
