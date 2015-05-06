@@ -1,5 +1,6 @@
 ## Download
-  *  (22 Dec 2014) *aprof 0.2.1*: [https://drive.google.com/file/d/0BzPEdOad795Xd3J3WW1MOW8zaWs/view?usp=sharing](TGZ
+
+  *  (22 Dec 2014) *aprof 0.2.1*: [TGZ](https://drive.google.com/file/d/0BzPEdOad795Xd3J3WW1MOW8zaWs/view?usp=sharing)
   * (10 Dec 2013) *aprof-plot 0.2.0*: [https://aprof.googlecode.com/files/aprof-plot-0.2.0.tar.gz](TGZ)
 
 ## Overview
