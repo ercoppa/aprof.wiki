@@ -4,7 +4,7 @@
 
 ## Overview ##
 
-Input-Sensitive profiling is a novel performance profiling methodology for helping developers discover hidden asymptotic inefficiencies in the code. It has been described in a [PLDI 2012 paper](http://code.google.com/p/aprof/#Research_papers), where you can find a more detailed description about this technique.
+Input-Sensitive profiling is a novel performance profiling methodology for helping developers discover hidden asymptotic inefficiencies in the code. It has been described in a [PLDI 2012 paper](Home#research-papers), where you can find a more detailed description about this technique.
 
 From one or more runs of a program, `aprof` automatically measures how the performance of individual routines scales as a function of the input size, yielding clues to their growth rate and to the ["big-O"](http://xlinux.nist.gov/dads/HTML/bigOnotation.html) of the program. The output of the profiler is, for each executed routine of the program, a set of tuples that aggregate performance costs by input size. A distinguishing feature of this approach is the ability to automatically measure the size of the input given to a generic routine. In classical analysis of algorithms based on theoretical cost models, the input size of a procedure is a parameter known a _priori_ and clear from the abstract description of the underlying algorithm. But in practice, when a routine is invoked in the context of a real application, the size of its input is unknown to the analysis tool.
 
