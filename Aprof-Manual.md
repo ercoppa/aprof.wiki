@@ -84,7 +84,7 @@ So, the first call requires 256 seconds, the second one 512 and the third one 10
 The info provided by <code>aprof</code> is a lot more precise: for example you can easily draw a chart and evaluate the trend growth rate (a linear trend as expected). A traditional profiler can only give you aggregate info because it does not know the input size of a routine invocation and therefore it treats all the routine calls as executed on the same unknown input size.<br>
 <br>
 <table><thead><th> <b>traditional profiler</b> </th><th> <b><code>aprof</code></b> </th></thead><tbody>
-<tr><td> <img src='http://aprof.googlecode.com/svn/trunk/wiki_images/example-2a.png' /> </td><td> <img src='http://aprof.googlecode.com/svn/trunk/wiki_images/example-2b.png' /> </td></tr></tbody></table>
+<tr><td> <img src='https://raw.githubusercontent.com/ercoppa/aprof/master/wiki_images/example-2a.png' /> </td><td> <img src='https://raw.githubusercontent.com/ercoppa/aprof/master/wiki_images/example-2b.png' /> </td></tr></tbody></table>
 
 <h4>Example 4</h4>
 
