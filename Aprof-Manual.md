@@ -143,19 +143,6 @@ Possible valid values are: 1, 2, 4, 8, 16.</blockquote>
 
 <blockquote>Load previous reports (from cwd or log dir) and add performance tuples of the current run. This implies --single-log option.</blockquote>
 
-<a href='Hidden comment: 
-== aprof specific client requests ==
-
-In the stable version of aprof, client requests are used only for external function entry/exit point tracing. See [AprofOnARM_PPC this page] for more details. Two client requests are parsed by aprof:
-
-# VALGRIND_DO_CLIENT_REQUEST(<dummy_var>, 0, VG_USERREQ_TOOL_BASE("V", "A"), <function_identifier>, <function_status>, 0, 0, 0);
-# VALGRIND_DO_CLIENT_REQUEST(<dummy_var>, 0, VG_USERREQ_TOOL_BASE("V", "A"), <function_identifier>, <function_status>, 0, 0, 0);
-
-where:
-* <dummy_var> is an int variable (not used)
-* <function_identifier> is an identifier of the function (e.g., the routine address)
-* <function_status>: one if entry point; two if exit point
-'></a><br>
 <br>
 <h2><code>aprof-helper</code></h2>
 
