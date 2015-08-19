@@ -8,7 +8,7 @@ To start a profile run for a program, execute:
 cd aprof-X.Y.Z
 ./inst/bin/valgrind --tool=aprof your-program [program options]
 ```
-aprof will produce, in the working directory, a report for each thread of your program. Each report is a text file that has a name of the form `command_PID_TID_MEM-RES.aprof` where: `command` is the binary name, `PID` is the process ID, `TID` is the thread ID, and MEM-RES is the [memory resolution](aprof manual#aprof-command-line-options). It contains profile data in [aprof's file format](ReportFileFormat.md). Report files can be visualized with [aprof-plot](Aprofplot.md).
+aprof will produce, in the working directory, a report for each thread of your program. Each report is a text file that has a name of the form `command_PID_TID_MEM-RES.aprof` where: `command` is the binary name, `PID` is the process ID, `TID` is the thread ID, and MEM-RES is the [memory resolution](aprof manual#aprof-command-line-options). It contains profile data in [aprof's file format](ReportFileFormat). Report files can be visualized with [aprof-plot](Aprofplot).
 
 ### Visualize profile reports ###
 
