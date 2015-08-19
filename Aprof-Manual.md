@@ -114,7 +114,7 @@ on this example <code>aprof</code> gives us all the information needed to draw a
 
 <h2>Usage</h2>
 
-See the [Basic Usage](basic usage page)
+See the [basic usage page](Basic Usage)
 
 <h2>aprof command-line options</h2>
 
