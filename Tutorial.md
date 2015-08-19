@@ -98,11 +98,11 @@ In order to analyze our report we can use [aprof-plot](aprof_plot_manual.md), a 
 
 Open the report in `aprof-plot` using the menu `File > Open File...` and search the report in your filesystem. This is what you should see:
 
-![http://aprof.googlecode.com/svn/trunk/wiki_images/tutorial-1.png](http://aprof.googlecode.com/svn/trunk/wiki_images/tutorial-1.png)
+![https://raw.githubusercontent.com/ercoppa/aprof/master/wiki_images/tutorial-1.png](https://raw.githubusercontent.com/ercoppa/aprof/master/wiki_images/tutorial-1.png)
 
 We can identify three main graphical components:
 
-![http://aprof.googlecode.com/svn/trunk/wiki_images/tutorial-2.png](http://aprof.googlecode.com/svn/trunk/wiki_images/tutorial-2.png)
+![https://raw.githubusercontent.com/ercoppa/aprof/master/wiki_images/tutorial-2.png](https://raw.githubusercontent.com/ercoppa/aprof/master/wiki_images/tutorial-2.png)
 
 The first component is the `routine table`. This a list of all profiled routines of your program with several useful information (e.g., name, cumulative cost, number of collected RMS, etc.).
 
@@ -116,16 +116,16 @@ In order to have a more detailed explanation of all `aprof-plot` components and 
 
 Let's focus on our quick sort implementation. Select `quick_sort_ric` function in the routine table and observe the `cost plot` chart (the first one):
 
-![http://aprof.googlecode.com/svn/trunk/wiki_images/tutorial-3.png](http://aprof.googlecode.com/svn/trunk/wiki_images/tutorial-3.png)
+![https://raw.githubusercontent.com/ercoppa/aprof/master/wiki_images/tutorial-3.png](https://raw.githubusercontent.com/ercoppa/aprof/master/wiki_images/tutorial-3.png)
 
 On x axis we have the [RMS metric](aprof_manual#Input_size_estimation:_Read_Memory_Size_(RMS).md). This can be seen as an estimate of input sizes on which your function was executed. Instead, on y axis we find an execution cost metric (by default `aprof` counts the number of executed [basic blocks](aprof_manual#Performance_Metric.md)). Points of the chart are colored based on their frequency (number of times your routine was executed on a specific RMS). The legend on the top specifies the frequency value of each color:
 
-![http://aprof.googlecode.com/svn/trunk/wiki_images/Color-scale.png](http://aprof.googlecode.com/svn/trunk/wiki_images/Color-scale.png)
+![https://raw.githubusercontent.com/ercoppa/aprof/master/wiki_images/Color-scale.png](https://raw.githubusercontent.com/ercoppa/aprof/master/wiki_images/Color-scale.png)
 
 Select an area of the chart with your mouse in order to zoom in and better analyze points for small values of RMS:
 
-![http://aprof.googlecode.com/svn/trunk/wiki_images/tutorial-3a.png](http://aprof.googlecode.com/svn/trunk/wiki_images/tutorial-3a.png)
-![http://aprof.googlecode.com/svn/trunk/wiki_images/tutorial-3b.png](http://aprof.googlecode.com/svn/trunk/wiki_images/tutorial-3b.png)
+![https://raw.githubusercontent.com/ercoppa/aprof/master/wiki_images/tutorial-3a.png](https://raw.githubusercontent.com/ercoppa/aprof/master/wiki_images/tutorial-3a.png)
+![https://raw.githubusercontent.com/ercoppa/aprof/master/wiki_images/tutorial-3b.png](https://raw.githubusercontent.com/ercoppa/aprof/master/wiki_images/tutorial-3b.png)
 
 This chart reveals two things:
   * the trend of `quick_sort_ric` does not appear to be quadratic; perhaps linear or `n*log(n)`;
@@ -133,44 +133,44 @@ This chart reveals two things:
 
 We can analyze in more detail our input workload using the `RMS frequency plot` (the second one; the chart is zoomed in):
 
-![http://aprof.googlecode.com/svn/trunk/wiki_images/tutorial-10.png](http://aprof.googlecode.com/svn/trunk/wiki_images/tutorial-10.png) ![http://aprof.googlecode.com/svn/trunk/wiki_images/tutorial-15.png](http://aprof.googlecode.com/svn/trunk/wiki_images/tutorial-15.png)
+![https://raw.githubusercontent.com/ercoppa/aprof/master/wiki_images/tutorial-10.png](https://raw.githubusercontent.com/ercoppa/aprof/master/wiki_images/tutorial-10.png) ![https://raw.githubusercontent.com/ercoppa/aprof/master/wiki_images/tutorial-15.png](https://raw.githubusercontent.com/ercoppa/aprof/master/wiki_images/tutorial-15.png)
 
 This chart confirms our observation on the frequency of input sizes. The `routine profile`, shown on the right, can be useful if we want to know the exact frequency (or cost) of each RMS value.
 
 Now, enable the `curve bounding plot`:
 
-![http://aprof.googlecode.com/svn/trunk/wiki_images/tutorial-4.png](http://aprof.googlecode.com/svn/trunk/wiki_images/tutorial-4.png)
+![https://raw.githubusercontent.com/ercoppa/aprof/master/wiki_images/tutorial-4.png](https://raw.githubusercontent.com/ercoppa/aprof/master/wiki_images/tutorial-4.png)
 
 By scrolling down the charts' area, you should see this new chart:
 
-![http://aprof.googlecode.com/svn/trunk/wiki_images/tutorial-5.png](http://aprof.googlecode.com/svn/trunk/wiki_images/tutorial-5.png)
+![https://raw.githubusercontent.com/ercoppa/aprof/master/wiki_images/tutorial-5.png](https://raw.githubusercontent.com/ercoppa/aprof/master/wiki_images/tutorial-5.png)
 
 This chart allows us to simply apply the `guess ratio rule`. This is a simple method for evaluating the growth rate of a function by considering a guess function `H(n)` and analyzing the trend of ratio `T(n)/H(n)` (where `T(n)` is the function cost of our routine and `n` the RMS values). If `T ∈ O(H)`, then the ratio will stabilize to a non-negative constant, while if `T ∉ O(H)` it (eventually) increases.
 
 In the last screenshot, we observe that the trend of ratio `T(n)/n` (where `T(n)` is cost of our routine and `n` is the value of RMS) does not stabilize to a constant. Our next guess should be `n * log(n)`:
 
-![http://aprof.googlecode.com/svn/trunk/wiki_images/tutorial-6.png](http://aprof.googlecode.com/svn/trunk/wiki_images/tutorial-6.png) ![http://aprof.googlecode.com/svn/trunk/wiki_images/tutorial-7.png](http://aprof.googlecode.com/svn/trunk/wiki_images/tutorial-7.png)
+![https://raw.githubusercontent.com/ercoppa/aprof/master/wiki_images/tutorial-6.png](https://raw.githubusercontent.com/ercoppa/aprof/master/wiki_images/tutorial-6.png) ![https://raw.githubusercontent.com/ercoppa/aprof/master/wiki_images/tutorial-7.png](https://raw.githubusercontent.com/ercoppa/aprof/master/wiki_images/tutorial-7.png)
 
 The trend stabilizes to a constant :)
 If we try with `n^2`:
 
-![http://aprof.googlecode.com/svn/trunk/wiki_images/tutorial-8.png](http://aprof.googlecode.com/svn/trunk/wiki_images/tutorial-8.png)
+![https://raw.githubusercontent.com/ercoppa/aprof/master/wiki_images/tutorial-8.png](https://raw.githubusercontent.com/ercoppa/aprof/master/wiki_images/tutorial-8.png)
 
 Zoom in:
 
-![http://aprof.googlecode.com/svn/trunk/wiki_images/tutorial-9.png](http://aprof.googlecode.com/svn/trunk/wiki_images/tutorial-9.png)
-![http://aprof.googlecode.com/svn/trunk/wiki_images/tutorial-11.png](http://aprof.googlecode.com/svn/trunk/wiki_images/tutorial-11.png)
+![https://raw.githubusercontent.com/ercoppa/aprof/master/wiki_images/tutorial-9.png](https://raw.githubusercontent.com/ercoppa/aprof/master/wiki_images/tutorial-9.png)
+![https://raw.githubusercontent.com/ercoppa/aprof/master/wiki_images/tutorial-11.png](https://raw.githubusercontent.com/ercoppa/aprof/master/wiki_images/tutorial-11.png)
 
 The trend slowly decreases. In conclusion, the visualized profiles seem to confirm that our implementation of quick sort (and in particular of `quick_sort_ric`) is bounded by `O(n * log(n))`.
 
 Now, select in the routine table the `partition` function. Its curve bounding plot is:
 
-![http://aprof.googlecode.com/svn/trunk/wiki_images/tutorial-12.png](http://aprof.googlecode.com/svn/trunk/wiki_images/tutorial-12.png)
+![https://raw.githubusercontent.com/ercoppa/aprof/master/wiki_images/tutorial-12.png](https://raw.githubusercontent.com/ercoppa/aprof/master/wiki_images/tutorial-12.png)
 
 The chart is a little bit chaotic. We can smooth the trend:
 
-![http://aprof.googlecode.com/svn/trunk/wiki_images/tutorial-13.png](http://aprof.googlecode.com/svn/trunk/wiki_images/tutorial-13.png)
-![http://aprof.googlecode.com/svn/trunk/wiki_images/tutorial-14.png](http://aprof.googlecode.com/svn/trunk/wiki_images/tutorial-14.png)
+![https://raw.githubusercontent.com/ercoppa/aprof/master/wiki_images/tutorial-13.png](https://raw.githubusercontent.com/ercoppa/aprof/master/wiki_images/tutorial-13.png)
+![https://raw.githubusercontent.com/ercoppa/aprof/master/wiki_images/tutorial-14.png](https://raw.githubusercontent.com/ercoppa/aprof/master/wiki_images/tutorial-14.png)
 
 We can see that the trend (almost) stabilizes to a specific constant and therefore our `partition` routine can be assumed to be linear (at least on the tested workload).
 
@@ -200,13 +200,13 @@ int main() {
 
 If we profile the program and open the new report, we can see that `quick_sort_ric` has a clear quadratic trend:
 
-![http://aprof.googlecode.com/svn/trunk/wiki_images/tutorial-16.png](http://aprof.googlecode.com/svn/trunk/wiki_images/tutorial-16.png)
-![http://aprof.googlecode.com/svn/trunk/wiki_images/tutorial-17.png](http://aprof.googlecode.com/svn/trunk/wiki_images/tutorial-17.png)
+![https://raw.githubusercontent.com/ercoppa/aprof/master/wiki_images/tutorial-16.png](https://raw.githubusercontent.com/ercoppa/aprof/master/wiki_images/tutorial-16.png)
+![https://raw.githubusercontent.com/ercoppa/aprof/master/wiki_images/tutorial-17.png](https://raw.githubusercontent.com/ercoppa/aprof/master/wiki_images/tutorial-17.png)
 
 This is the result of our pivot choice. Of course the trend of `partition` does not change: it remains linear but the trend is a lot neater:
 
-![http://aprof.googlecode.com/svn/trunk/wiki_images/tutorial-18.png](http://aprof.googlecode.com/svn/trunk/wiki_images/tutorial-18.png)
-![http://aprof.googlecode.com/svn/trunk/wiki_images/tutorial-19.png](http://aprof.googlecode.com/svn/trunk/wiki_images/tutorial-19.png)
+![https://raw.githubusercontent.com/ercoppa/aprof/master/wiki_images/tutorial-18.png](https://raw.githubusercontent.com/ercoppa/aprof/master/wiki_images/tutorial-18.png)
+![https://raw.githubusercontent.com/ercoppa/aprof/master/wiki_images/tutorial-19.png](https://raw.githubusercontent.com/ercoppa/aprof/master/wiki_images/tutorial-19.png)
 
 In conclusion with `aprof` and `aprof-plot` we can profile our application, obtain clues about groth rates of our routines and possibly find some asymptotic bottlenecks. Moreover, we can understand some properties of our input workloads (e.g., typical input sizes and their frequency).
 
