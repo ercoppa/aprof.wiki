@@ -4,7 +4,7 @@ Currently, aprof does not ship with Valgrind, so you have to download it from ou
 
 Alternatively, if you want to try the latest version under development, you can download it from GIT:
 ```
-git clone git@github.com:ercoppa/aprof.git
+git clone https://github.com/ercoppa/aprof
 ```
 
 (stable version) Uncompress the tgz package and compile it (**automake tools are needed**):
@@ -31,7 +31,7 @@ You can download the latest release of aprof-plot from the [download section](Ho
 
 Alternatively, if you want to try the latest version under development, you can download it from GIT:
 ```
-git clone git@github.com:ercoppa/aprof.git
+git clone https://github.com/ercoppa/aprof
 ```
 
 JCommon, JFreeChart and RSyntaxTextArea are required by aprofplot; they are included in the aprofplot code repository (under `aprofplot/lib`).
