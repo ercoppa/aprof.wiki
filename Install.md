@@ -38,12 +38,7 @@ JCommon, JFreeChart and RSyntaxTextArea are required by aprofplot; they are incl
 
 In order to use the source code browsing function, you need to have installed on your system a recent version of [ctags](http://ctags.sourceforge.net/). On Mac OS X, you can download a recent binary (dmg) of ctags [here](http://code.google.com/p/rudix/downloads/detail?name=ctags-5.8-1.dmg&can=2&q=label%3ARudix-2011). Then you need to set in aprof-plot `/usr/local/bin/exuberant-ctags` as ctags binary (see below).
 
-To make the jar file, run the following commands:
-
-```
-cd aprofplot
-ant jar
-```
+To make the jar file, import the NetBeans project from `aprofplot/` and build it.
 
 #### Set ctags binary path ####
 
