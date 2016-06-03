@@ -7,26 +7,31 @@ Alternatively, if you want to try the latest version under development, you can 
 git clone git@github.com:ercoppa/aprof.git
 ```
 
-Uncompress the tgz package (if stable version) and compile it (**automake tools are needed**):
+(stable version) Uncompress the tgz package and compile it (**automake tools are needed**):
 ```
-cd aprof-X.Y.Z
+cd aprof-X.Y.Z/valgrind
 ./build.sh
 ```
-last stable version includes Valgrind 3.11.0
+(development version) Compile it (**automake tools are needed**):
+```
+cd aprof/valgrind
+./build.sh
+```
+last development version includes Valgrind 3.11.0
 
-aprof will be installed locally under the `aprof-X.Y.Z/inst` directory. See [Basic usage](BasicUsage.md).
+aprof will be installed locally under the `aprof-X.Y.Z/inst` directory. See [Basic usage](Basic-Usage).
 
 **Please note** that the `README` and `INSTALL` files in the source directory are the ones provided by Valgrind developers and they can give you different instructions (goal: system installation).
 
-If you are on an ARM/PPC architecture please read [this](AprofOnARM_PPC.md) first.
+<!--If you are on an ARM/PPC architecture please read [this](AprofOnARM_PPC.md) first.-->
 
 ### Install aprof-plot ###
 
-You can download the latest release of aprof-plot from the [download section](http://code.google.com/p/aprof/downloads/list).
+You can download the latest release of aprof-plot from the [download section](Home#Download).
 
-Alternatively, if you want to try the latest version under development, you can download it from SVN:
+Alternatively, if you want to try the latest version under development, you can download it from GIT:
 ```
-svn checkout http://aprof.googlecode.com/svn/trunk/aprofplot aprofplot
+git clone git@github.com:ercoppa/aprof.git
 ```
 
 JCommon, JFreeChart and RSyntaxTextArea are required by aprofplot; they are included in the aprofplot code repository (under `aprofplot/lib`).
