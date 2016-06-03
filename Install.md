@@ -1,6 +1,6 @@
 ### Install aprof ###
 
-Currently, aprof does not ship with Valgrind, so you have to download it from our [download section](http://code.google.com/p/aprof/downloads/list).
+Currently, aprof does not ship with Valgrind, so you have to download it from our [download section](Home#Download).
 
 Alternatively, if you want to try the latest version under development, you can download it from SVN:
 ```
