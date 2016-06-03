@@ -2,9 +2,9 @@
 
 Currently, aprof does not ship with Valgrind, so you have to download it from our [download section](Home#Download).
 
-Alternatively, if you want to try the latest version under development, you can download it from SVN:
+Alternatively, if you want to try the latest version under development, you can download it from GIT:
 ```
-svn checkout http://aprof.googlecode.com/svn/trunk/valgrind aprof
+git clone git@github.com:ercoppa/aprof.git
 ```
 
 Uncompress the tgz package (if stable version) and compile it (**automake tools are needed**):
@@ -12,7 +12,7 @@ Uncompress the tgz package (if stable version) and compile it (**automake tools 
 cd aprof-X.Y.Z
 ./build.sh
 ```
-last stable version includes Valgrind 3.9.0 - svn rev. 13392.
+last stable version includes Valgrind 3.11.0
 
 aprof will be installed locally under the `aprof-X.Y.Z/inst` directory. See [Basic usage](BasicUsage.md).
 
