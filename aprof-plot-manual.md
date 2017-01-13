@@ -11,7 +11,7 @@ An Input-Sensitive profiler produces large amounts of information. As increasing
 
 ## Run aprof-plot ##
 
-See the [basic usage page](BasicUsage#Visualize_profile_reports.md).
+See the [basic usage page](Basic-Usage).
 
 ## User interface overview ##
 
